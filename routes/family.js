@@ -2,7 +2,7 @@ const express = require('express');
 const router = express.Router();
 const pool = require('../config/db');
 const jwt = require('jsonwebtoken');
-const { getJwtSecret } = require('../../../shared/jwt-secret');
+const { getJwtSecret } = require('../shared/jwt-secret');
 
 // Middleware to verify token
 const authenticateToken = (req, res, next) => {

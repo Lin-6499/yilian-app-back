@@ -3,7 +3,7 @@ const router = express.Router();
 const pool = require('../config/db');
 const jwt = require('jsonwebtoken');
 const { createNotification } = require('../services/notificationService');
-const { getJwtSecret } = require('../../../shared/jwt-secret');
+const { getJwtSecret } = require('../shared/jwt-secret');
 
 // Ensure dispute table exists (shared with admin backend)
 (async () => {

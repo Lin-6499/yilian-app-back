@@ -4,7 +4,7 @@ const pool = require('../config/db');
 const jwt = require('jsonwebtoken');
 const { createNotification } = require('../services/notificationService');
 const { readSosConfig, resolveSosTarget } = require('../services/sosConfigService');
-const { getJwtSecret } = require('../../../shared/jwt-secret');
+const { getJwtSecret } = require('../shared/jwt-secret');
 
 // Middleware to verify token
 const authenticateToken = (req, res, next) => {

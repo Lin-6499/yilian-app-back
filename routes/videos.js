@@ -1,7 +1,7 @@
 const express = require('express');
 const jwt = require('jsonwebtoken');
 const pool = require('../config/db');
-const { getJwtSecret } = require('../../../shared/jwt-secret');
+const { getJwtSecret } = require('../shared/jwt-secret');
 
 const router = express.Router();
 
